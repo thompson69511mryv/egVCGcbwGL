@@ -1,0 +1,25 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'purple']
+selected_color = random.choice(colors)
+
+print("Selected color:", selected_color)
+
+numbers = [1, 2, 3, 4, 5]
+shuffled_numbers = random.sample(numbers, len(numbers))
+
+print("Shuffled numbers:", shuffled_numbers)
+
+dice_roll = random.randint(1, 6)
+
+print("Dice roll:", dice_roll)
+
+coin_flip = random.choice(['Heads', 'Tails'])
+
+print("Coin flip:", coin_flip)
+
+random_numbers = [random.randint(1, 10) for _ in range(5)]
+
+print("Random numbers:", random_numbers)
+```
